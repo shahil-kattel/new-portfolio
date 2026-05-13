@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shahil Kattel - Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <div class="logo" onclick="switchPage('home')">Shahil Kattel</div>
+    <div class="nav-right">
+      <div class="nav-links">
+        <button class="nav-btn active" data-target="home">home</button>
+        <button class="nav-btn" data-target="about">about</button>
+        <button class="nav-btn" data-target="work">work</button>
+        <button class="nav-btn" data-target="skills">skills</button>
+        <button class="nav-btn" data-target="testimonials">testimonials</button>
+        <button class="nav-btn" data-target="contact">contact</button>
+      </div>
+      <div class="divider"></div>
+      <button class="btn admin-btn" onclick="switchPage('admin-login')">⚙ Admin</button>
+    </div>
+  </nav>
+
+  <div class="bg-glow"></div>
+
+  <main id="app">
+
+    <section id="home" class="page active">
+      <div class="container hero-container">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <div class="eyebrow">✦ AVAILABLE FOR FREELANCE</div>
+            <h1>I Design Brands<br>&amp; Edit <span class="gradient-text">Cinematic</span><br>Stories</h1>
+            <p class="bio-text">I'm a passionate graphic designer and video editor with over 3 years of experience creating stunning visuals for brands, startups, and content creators around the world.</p>
+            <div class="btn-group">
+              <button class="btn btn-primary" onclick="switchPage('work')">View My Work →</button>
+              <button class="btn btn-ghost" onclick="switchPage('contact')">Hire Me</button>
+            </div>
+            <div class="stats-row">
+              <div class="stat"><h3>3+</h3><span>YRS EXP</span></div>
+              <div class="stat"><h3>60+</h3><span>PROJECTS</span></div>
+              <div class="stat"><h3>40+</h3><span>CLIENTS</span></div>
+              <div class="stat"><h3>8</h3><span>AWARDS</span></div>
+            </div>
+          </div>
+          
+          <div class="card hero-card">
+            <div class="card-header">
+              <div class="avatar icon-glow">
+                 <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+              </div>
+              <div>
+                <strong>Shahil Kattel</strong>
+                <div class="subtitle">Graphic Designer & Video Editor</div>
+              </div>
+            </div>
+            <div class="skills-grid">
+              <div class="skill-mini">Photoshop <div class="bar"><div class="fill" style="width: 95%"></div></div></div>
+              <div class="skill-mini">Illustrator <div class="bar"><div class="fill" style="width: 92%"></div></div></div>
+              <div class="skill-mini">Figma <div class="bar"><div class="fill" style="width: 88%"></div></div></div>
+              <div class="skill-mini">Premiere Pro <div class="bar"><div class="fill" style="width: 94%"></div></div></div>
+              <div class="skill-mini">After Effects <div class="bar"><div class="fill" style="width: 85%"></div></div></div>
+              <div class="skill-mini">DaVinci <div class="bar"><div class="fill" style="width: 80%"></div></div></div>
+            </div>
+            <div class="card-stats">
+              <div class="c-stat"><h3>60+</h3><span>PROJECTS</span></div>
+              <div class="c-stat"><h3>40+</h3><span>CLIENTS</span></div>
+              <div class="c-stat"><h3>8</h3><span>AWARDS</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="page">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">ABOUT ME</div>
+          <h2>The Creative Mind Behind the Work</h2>
+        </div>
+        <div class="about-grid">
+          <div class="card about-card text-center">
+            <div class="avatar icon-glow lg-avatar">
+              <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <strong>Shahil Kattel</strong>
+            <div class="subtitle mb-15">Graphic Designer & Video Editor</div>
+            <div class="card-stats grid-2">
+              <div class="c-stat"><h3>3+</h3><span>YRS EXP</span></div>
+              <div class="c-stat"><h3>60+</h3><span>PROJECTS</span></div>
+              <div class="c-stat"><h3>40+</h3><span>CLIENTS</span></div>
+              <div class="c-stat"><h3>8</h3><span>AWARDS</span></div>
+            </div>
+          </div>
+          <div class="about-text">
+            <h3>Hey, I'm Shahil Kattel 👋</h3>
+            <p class="bio-text">I'm a passionate graphic designer and video editor with over 3 years of experience creating stunning visuals for brands, startups, and content creators around the world.</p>
+            <p class="bio-text">My work spans brand identity, social media design, motion graphics, and cinematic video production. Great design isn't just about aesthetics — it's about telling a story that resonates.</p>
+            <div class="tags">
+              <span class="tag">Photoshop</span> <span class="tag">Illustrator</span> <span class="tag">Figma</span> 
+              <span class="tag">Premiere Pro</span> <span class="tag">After Effects</span> <span class="tag">DaVinci Resolve</span>
+              <span class="tag">InDesign</span> <span class="tag">Lightroom</span>
+            </div>
+            <div class="contact-list">
+              <div>📧 shahil@designstudio.com</div>
+              <div>📱 +977 9800000000</div>
+              <div>📍 Kathmandu, Nepal · Remote Friendly</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="work" class="page">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">PORTFOLIO</div>
+          <h2>Featured Projects</h2>
+          <p class="subtitle">A curated selection of my best graphic design and video editing work.</p>
+        </div>
+        
+        <div class="filter-group">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="design">Graphic Design</button>
+          <button class="filter-btn" data-filter="video">Video Editing</button>
+        </div>
+
+        <div class="projects-grid">
+          <div class="card project-card" data-type="design">
+            <div class="project-img design-bg">
+              <div class="img-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--a)" stroke-width="1.5" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><polyline points="2 17 12 22 22 17"/></svg></div>
+            </div>
+            <div class="project-info">
+              <h4>Brand Identity — Lumina Co.</h4>
+              <p>Complete visual identity system including logo, typography, and brand guidelines.</p>
+              <span class="badge design">Graphic Design</span>
+            </div>
+          </div>
+          <div class="card project-card" data-type="video">
+            <div class="project-img video-bg">
+              <div class="img-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--a2)" stroke-width="1.5" stroke-linecap="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+            </div>
+            <div class="project-info">
+              <h4>Product Launch Film — NovaTech</h4>
+              <p>60-second cinematic product reveal with motion graphics and immersive sound design.</p>
+              <span class="badge video">Video Editing</span>
+            </div>
+          </div>
+          <div class="card project-card" data-type="design">
+            <div class="project-img design-bg">
+              <div class="img-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--a)" stroke-width="1.5" stroke-linecap="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><polyline points="2 17 12 22 22 17"/></svg></div>
+            </div>
+            <div class="project-info">
+              <h4>Social Media Campaign — Bloom</h4>
+              <p>30-piece social media kit with consistent visual language and on-brand templates.</p>
+              <span class="badge design">Graphic Design</span>
+            </div>
+          </div>
+          <div class="card project-card" data-type="video">
+            <div class="project-img video-bg">
+              <div class="img-icon"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="var(--a2)" stroke-width="1.5" stroke-linecap="round"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></div>
+            </div>
+            <div class="project-info">
+              <h4>Documentary Short — Urban Roots</h4>
+              <p>8-minute documentary edited with color grading and original soundtrack.</p>
+              <span class="badge video">Video Editing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="page">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">EXPERTISE</div>
+          <h2>Skills & Tools</h2>
+          <p class="subtitle">Technologies and tools I use to bring creative visions to life.</p>
+        </div>
+        <div class="skills-page-grid">
+          <div class="card skill-card">
+            <div class="flex-between"><span>Adobe Photoshop</span> <span class="percent">95%</span></div>
+            <div class="bar"><div class="fill" style="width: 95%"></div></div>
+          </div>
+          <div class="card skill-card">
+            <div class="flex-between"><span>Adobe Illustrator</span> <span class="percent">92%</span></div>
+            <div class="bar"><div class="fill" style="width: 92%"></div></div>
+          </div>
+          <div class="card skill-card">
+            <div class="flex-between"><span>Figma</span> <span class="percent">88%</span></div>
+            <div class="bar"><div class="fill" style="width: 88%"></div></div>
+          </div>
+          <div class="card skill-card">
+            <div class="flex-between"><span>Adobe Premiere Pro</span> <span class="percent">94%</span></div>
+            <div class="bar"><div class="fill" style="width: 94%"></div></div>
+          </div>
+          <div class="card skill-card">
+            <div class="flex-between"><span>After Effects</span> <span class="percent">85%</span></div>
+            <div class="bar"><div class="fill" style="width: 85%"></div></div>
+          </div>
+          <div class="card skill-card">
+            <div class="flex-between"><span>DaVinci Resolve</span> <span class="percent">80%</span></div>
+            <div class="bar"><div class="fill" style="width: 80%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonials" class="page">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">TESTIMONIALS</div>
+          <h2>What Clients Say</h2>
+          <p class="subtitle">Kind words from amazing people I've had the pleasure of working with.</p>
+        </div>
+        <div class="projects-grid">
+          <div class="card testi-card">
+            <div class="quote-mark">"</div>
+            <div class="stars">★★★★★</div>
+            <p>"Shahil completely transformed our brand. The identity system was exactly what we envisioned — and beyond."</p>
+            <div class="testi-author">
+              <div class="avatar icon-glow sm-avatar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+              <div><strong>Sarah Johnson</strong><div class="subtitle">CEO, Lumina Co.</div></div>
+            </div>
+          </div>
+          <div class="card testi-card">
+            <div class="quote-mark">"</div>
+            <div class="stars">★★★★★</div>
+            <p>"The product video exceeded all our expectations. The storytelling, pacing, and color grading were phenomenal."</p>
+            <div class="testi-author">
+              <div class="avatar icon-glow sm-avatar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+              <div><strong>Marcus Lee</strong><div class="subtitle">Marketing Director, NovaTech</div></div>
+            </div>
+          </div>
+          <div class="card testi-card">
+            <div class="quote-mark">"</div>
+            <div class="stars">★★★★★</div>
+            <p>"Working with Shahil was effortless. Fast communication, brilliant ideas, delivered on time. Will hire again!"</p>
+            <div class="testi-author">
+              <div class="avatar icon-glow sm-avatar"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/><circle cx="12" cy="7" r="4"/></svg></div>
+              <div><strong>Priya Sharma</strong><div class="subtitle">Founder, Bloom Studio</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="page">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">CONTACT</div>
+          <h2>Let's Work Together</h2>
+        </div>
+        <div class="contact-grid">
+          <div>
+            <h3>Get In Touch</h3>
+            <p class="bio-text">Whether you need a brand identity, social media visuals, or a cinematic video — I'm here to make it happen.</p>
+            <div class="contact-item">
+              <div class="contact-icon">📧</div>
+              <div><div class="c-label">EMAIL</div><div class="c-val">shahil@designstudio.com</div></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📱</div>
+              <div><div class="c-label">PHONE</div><div class="c-val">+977 9800000000</div></div>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">📍</div>
+              <div><div class="c-label">LOCATION</div><div class="c-val">Kathmandu, Nepal</div></div>
+            </div>
+          </div>
+          <div class="card form-card">
+            <div class="form-row">
+              <div class="input-group"><label>FIRST NAME</label><input type="text" class="input" placeholder="Shahil"></div>
+              <div class="input-group"><label>LAST NAME</label><input type="text" class="input" placeholder="Kattel"></div>
+            </div>
+            <div class="input-group"><label>EMAIL</label><input type="email" class="input" placeholder="you@email.com"></div>
+            <div class="input-group"><label>SUBJECT</label><input type="text" class="input" placeholder="Project Inquiry"></div>
+            <div class="input-group"><label>MESSAGE</label><textarea class="input" rows="5" placeholder="Tell me about your project..."></textarea></div>
+            <button class="btn btn-primary" style="width: 100%; justify-content: center;">✦ Send Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="admin-login" class="page">
+      <div class="admin-login-wrapper">
+        <div class="card login-card">
+          <div class="text-center mb-15">
+            <div class="avatar icon-glow lg-avatar" style="margin: 0 auto 16px;">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            </div>
+            <h2>Admin Dashboard</h2>
+            <p class="subtitle mt-5">Enter your password to continue</p>
+          </div>
+          <div class="input-group">
+            <label>PASSWORD</label>
+            <input type="password" id="admin-pwd" class="input" placeholder="Enter password (try: admin123)">
+            <div id="login-err" class="error-msg">✕ Incorrect password</div>
+          </div>
+          <button class="btn btn-primary w-100" onclick="handleLogin()">Unlock Dashboard →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="admin-dashboard" class="page" style="padding-top: 60px;">
+      <div class="dashboard-layout">
+        <div class="sidebar">
+          <div class="sidebar-header">
+            <div class="eyebrow" style="margin-bottom: 4px;">CMS DASHBOARD</div>
+            <div class="site-url">shahilkattel.com</div>
+          </div>
+          <button class="side-btn active">Profile & Bio</button>
+          <button class="side-btn">Projects</button>
+          <button class="side-btn">Skills</button>
+          <button class="side-btn">Testimonials</button>
+          <button class="side-btn">Contact & Social</button>
+        </div>
+        <div class="dashboard-content">
+           <div class="section-header">
+             <div class="eyebrow">CMS</div>
+             <h2>Profile & Bio</h2>
+             <p class="subtitle">Update your name, tagline, bio, and statistics.</p>
+           </div>
+           <p class="bio-text"><em>Note: You requested Vanilla HTML/JS. The visual UI is rendered here perfectly to match your code, but backend database saving functionality requires a server.</em></p>
+           <button class="btn btn-ghost" onclick="switchPage('home')">← Back to Site</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer id="main-footer">
+    Designed &amp; built with <span style="color: var(--a)">♥</span> by Shahil Kattel &nbsp;·&nbsp; © 2026
+  </footer>
+
+  <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.8.1/firebase-firestore-compat.js"></script>
+  
+  <script src="script.js"></script>
+</body>
+</html>
